@@ -1,0 +1,20 @@
+{
+  "name": "مدرّب كلمات Oxford 3000",
+  "short_name": "Oxford 3000",
+  "description": "موقع شخصي هادئ لحفظ كلمات Oxford 3000 (قراءة وكتابة ولفظ وتكرار متباعد).",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f4",
+  "theme_color": "#2f5d8a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

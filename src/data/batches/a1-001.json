@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "a1__a_an__indefinite_article__1",
+    "word": "a, an",
+    "altSpellings": [
+      "a",
+      "an"
+    ],
+    "pos": [
+      "indefinite article"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/eɪ/, /æn/",
+    "arabic": "أداة تنكير (مفرد)",
+    "definitionEn": "used before a singular countable noun when referring to it for the first time",
+    "exampleEn": "I bought a notebook and an umbrella before the trip started.",
+    "verified": false
+  },
+  {
+    "id": "a1__about__adv-prep__1",
+    "word": "about",
+    "altSpellings": [],
+    "pos": [
+      "prep",
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈbaʊt/",
+    "arabic": "عن / حول / تقريباً",
+    "definitionEn": "on the subject of something; approximately",
+    "exampleEn": "We talked about our weekend plans for nearly an hour.",
+    "verified": false
+  },
+  {
+    "id": "a1__above__adv-prep__1",
+    "word": "above",
+    "altSpellings": [],
+    "pos": [
+      "prep",
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈbʌv/",
+    "arabic": "فوق / أعلى من",
+    "definitionEn": "at or to a higher place or level than something else",
+    "exampleEn": "The picture hangs just above the wooden sofa.",
+    "verified": false
+  },
+  {
+    "id": "a1__across__adv-prep__1",
+    "word": "across",
+    "altSpellings": [],
+    "pos": [
+      "prep",
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈkrɔːs/",
+    "arabic": "عبر / إلى الجهة الأخرى",
+    "definitionEn": "from one side of something to the other",
+    "exampleEn": "They walked across the bridge just before sunset.",
+    "verified": false
+  },
+  {
+    "id": "a1__action__n__1",
+    "word": "action",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈækʃən/",
+    "arabic": "فعل / حركة / إجراء",
+    "definitionEn": "the process of doing something to achieve a goal",
+    "exampleEn": "We need to take quick action before the problem gets worse.",
+    "verified": false
+  },
+  {
+    "id": "a1__activity__n__1",
+    "word": "activity",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ækˈtɪvəti/",
+    "arabic": "نشاط",
+    "definitionEn": "something that you do for enjoyment or a particular purpose",
+    "exampleEn": "Swimming is my favorite summer activity on weekends.",
+    "verified": false
+  },
+  {
+    "id": "a1__actor__n__1",
+    "word": "actor",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈæktər/",
+    "arabic": "ممثل",
+    "definitionEn": "a person who performs in plays, movies, or television shows",
+    "exampleEn": "The main actor gave a very believable performance in the film.",
+    "verified": false
+  },
+  {
+    "id": "a1__actress__n__1",
+    "word": "actress",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈæktrəs/",
+    "arabic": "ممثلة",
+    "definitionEn": "a woman who performs in plays, movies, or television shows",
+    "exampleEn": "The young actress won an award for her first leading role.",
+    "verified": false
+  },
+  {
+    "id": "a1__add__v__1",
+    "word": "add",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/æd/",
+    "arabic": "يضيف / يجمع",
+    "definitionEn": "to put something together with something else to increase it",
+    "exampleEn": "Please add a little salt to the soup before serving it.",
+    "verified": false
+  },
+  {
+    "id": "a1__address__n__1",
+    "word": "address",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈædˌrɛs/",
+    "arabic": "عنوان",
+    "definitionEn": "the details of the place where someone lives or works",
+    "exampleEn": "Send me your new address so I can mail the letter.",
+    "verified": false
+  },
+  {
+    "id": "a1__adult__n__1",
+    "word": "adult",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈdʌlt/",
+    "arabic": "بالغ / راشد",
+    "definitionEn": "a fully grown person who is no longer a child",
+    "exampleEn": "Every adult in the room agreed with the final decision.",
+    "verified": false
+  },
+  {
+    "id": "a1__advice__n__1",
+    "word": "advice",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ədˈvaɪs/",
+    "arabic": "نصيحة (غير معدود)",
+    "definitionEn": "an opinion or suggestion about what someone should do",
+    "exampleEn": "She gave me useful advice before my job interview.",
+    "verified": false
+  },
+  {
+    "id": "a1__afraid__adj__1",
+    "word": "afraid",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈfreɪd/",
+    "arabic": "خائف",
+    "definitionEn": "feeling fear or worry about something",
+    "exampleEn": "He was afraid of speaking in front of a large crowd.",
+    "verified": false
+  },
+  {
+    "id": "a1__after__prep__1",
+    "word": "after",
+    "altSpellings": [],
+    "pos": [
+      "prep"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈæftər/",
+    "arabic": "بعد",
+    "definitionEn": "later than a particular time or event",
+    "exampleEn": "We can go for coffee after the meeting finishes.",
+    "verified": false
+  },
+  {
+    "id": "a1__afternoon__n__1",
+    "word": "afternoon",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˌæftərˈnuːn/",
+    "arabic": "بعد الظهر",
+    "definitionEn": "the part of the day between noon and early evening",
+    "exampleEn": "I usually feel tired in the middle of the afternoon.",
+    "verified": false
+  },
+  {
+    "id": "a1__again__adv__1",
+    "word": "again",
+    "altSpellings": [],
+    "pos": [
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈɡɛn/",
+    "arabic": "مرة أخرى",
+    "definitionEn": "one more time; returning to an earlier state",
+    "exampleEn": "Could you say that phone number again more slowly?",
+    "verified": false
+  },
+  {
+    "id": "a1__age__n__1",
+    "word": "age",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/eɪdʒ/",
+    "arabic": "عمر / سنّ",
+    "definitionEn": "the number of years a person has lived or a thing has existed",
+    "exampleEn": "She started learning the piano at the age of seven.",
+    "verified": false
+  },
+  {
+    "id": "a1__ago__adv__1",
+    "word": "ago",
+    "altSpellings": [],
+    "pos": [
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈɡoʊ/",
+    "arabic": "مضى / قبل الآن",
+    "definitionEn": "used to show how far in the past something happened",
+    "exampleEn": "We moved to this neighborhood three years ago.",
+    "verified": false
+  },
+  {
+    "id": "a1__agree__v__1",
+    "word": "agree",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈɡriː/",
+    "arabic": "يوافق",
+    "definitionEn": "to have the same opinion as someone else",
+    "exampleEn": "Most of the team did not agree with the new schedule.",
+    "verified": false
+  },
+  {
+    "id": "a1__air__n__1",
+    "word": "air",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ɛr/",
+    "arabic": "هواء",
+    "definitionEn": "the invisible gas around the Earth that we breathe",
+    "exampleEn": "Let us open the window and get some fresh air.",
+    "verified": false
+  },
+  {
+    "id": "a1__airport__n__1",
+    "word": "airport",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɛrˌpɔːrt/",
+    "arabic": "مطار",
+    "definitionEn": "a place where planes take off and land, with buildings for passengers",
+    "exampleEn": "We arrived at the airport two hours before our flight.",
+    "verified": false
+  },
+  {
+    "id": "a1__all__det-pron__1",
+    "word": "all",
+    "altSpellings": [],
+    "pos": [
+      "det",
+      "pron"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ɔːl/",
+    "arabic": "كل / جميع",
+    "definitionEn": "the whole number or amount of something",
+    "exampleEn": "All the seats on the train were taken by nine o'clock.",
+    "verified": false
+  },
+  {
+    "id": "a1__also__adv__1",
+    "word": "also",
+    "altSpellings": [],
+    "pos": [
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɔːlsoʊ/",
+    "arabic": "أيضاً",
+    "definitionEn": "in addition; too",
+    "exampleEn": "She speaks Arabic fluently and also reads French very well.",
+    "verified": false
+  },
+  {
+    "id": "a1__always__adv__1",
+    "word": "always",
+    "altSpellings": [],
+    "pos": [
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɔːlˌweɪz/",
+    "arabic": "دائماً",
+    "definitionEn": "at all times; on every occasion",
+    "exampleEn": "He always checks his email before leaving the office.",
+    "verified": false
+  },
+  {
+    "id": "a1__amazing__adj__1",
+    "word": "amazing",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈmeɪzɪŋ/",
+    "arabic": "مذهل / رائع",
+    "definitionEn": "very surprising, especially in a way that makes you admire it",
+    "exampleEn": "The view from the top of the mountain was amazing.",
+    "verified": false
+  },
+  {
+    "id": "a1__and__conj__1",
+    "word": "and",
+    "altSpellings": [],
+    "pos": [
+      "conj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ænd/",
+    "arabic": "و",
+    "definitionEn": "used to connect words, phrases, or sentences together",
+    "exampleEn": "I bought bread, cheese, and tomatoes on my way home.",
+    "verified": false
+  },
+  {
+    "id": "a1__angry__adj__1",
+    "word": "angry",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈæŋɡri/",
+    "arabic": "غاضب",
+    "definitionEn": "feeling strong annoyance or displeasure",
+    "exampleEn": "She was angry because nobody had told her about the delay.",
+    "verified": false
+  },
+  {
+    "id": "a1__animal__n__1",
+    "word": "animal",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈænəməl/",
+    "arabic": "حيوان",
+    "definitionEn": "a living creature that is not a human or a plant",
+    "exampleEn": "The desert is home to many wild animals at night.",
+    "verified": false
+  },
+  {
+    "id": "a1__another__det-pron__1",
+    "word": "another",
+    "altSpellings": [],
+    "pos": [
+      "det",
+      "pron"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈnʌðər/",
+    "arabic": "آخر / واحد إضافي",
+    "definitionEn": "one more person or thing of the same kind",
+    "exampleEn": "Would you like another cup of tea before you leave?",
+    "verified": false
+  },
+  {
+    "id": "a1__answer__n-v__1",
+    "word": "answer",
+    "altSpellings": [],
+    "pos": [
+      "n",
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈænsər/",
+    "arabic": "جواب / يجيب",
+    "definitionEn": "a reply to a question; to reply to a question or message",
+    "exampleEn": "He did not know the answer, so he raised his hand to ask.",
+    "verified": false
+  },
+  {
+    "id": "a1__any__det-pron__1",
+    "word": "any",
+    "altSpellings": [],
+    "pos": [
+      "det",
+      "pron"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɛni/",
+    "arabic": "أي / بعض (في النفي والسؤال)",
+    "definitionEn": "used to refer to one or some things without saying which",
+    "exampleEn": "Do you have any questions about the new project?",
+    "verified": false
+  },
+  {
+    "id": "a1__anyone__pron__1",
+    "word": "anyone",
+    "altSpellings": [],
+    "pos": [
+      "pron"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɛniˌwʌn/",
+    "arabic": "أي شخص",
+    "definitionEn": "any person at all",
+    "exampleEn": "Please let me know if anyone calls while I am out.",
+    "verified": false
+  },
+  {
+    "id": "a1__anything__pron__1",
+    "word": "anything",
+    "altSpellings": [],
+    "pos": [
+      "pron"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɛniˌθɪŋ/",
+    "arabic": "أي شيء",
+    "definitionEn": "any thing at all",
+    "exampleEn": "I have not heard anything from them since Tuesday.",
+    "verified": false
+  },
+  {
+    "id": "a1__apartment__n__1",
+    "word": "apartment",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈpɑːrtmənt/",
+    "arabic": "شقة",
+    "definitionEn": "a set of rooms for living in, usually on one floor of a building",
+    "exampleEn": "They rented a quiet apartment near the city park.",
+    "verified": false
+  },
+  {
+    "id": "a1__apple__n__1",
+    "word": "apple",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈæpəl/",
+    "arabic": "تفاحة",
+    "definitionEn": "a round fruit with red, green, or yellow skin and crisp white flesh",
+    "exampleEn": "She packed a fresh green apple inside her lunch bag.",
+    "verified": false
+  },
+  {
+    "id": "a1__april__n__1",
+    "word": "April",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈeɪprəl/",
+    "arabic": "نيسان / أبريل",
+    "definitionEn": "the fourth month of the year",
+    "exampleEn": "The weather usually gets warmer toward the end of April.",
+    "verified": false
+  },
+  {
+    "id": "a1__area__n__1",
+    "word": "area",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɛriə/",
+    "arabic": "منطقة / مساحة",
+    "definitionEn": "a part of a town, country, or world; the size of a surface",
+    "exampleEn": "This area of the city is known for its old bookstores.",
+    "verified": false
+  },
+  {
+    "id": "a1__arm__n__1",
+    "word": "arm",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ɑːrm/",
+    "arabic": "ذراع",
+    "definitionEn": "the long part of the body between the shoulder and the hand",
+    "exampleEn": "He carried two heavy grocery bags under one arm.",
+    "verified": false
+  },
+  {
+    "id": "a1__around__adv-prep__1",
+    "word": "around",
+    "altSpellings": [],
+    "pos": [
+      "prep",
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈraʊnd/",
+    "arabic": "حول / تقريباً",
+    "definitionEn": "in a circle or on all sides; approximately",
+    "exampleEn": "We sat around the table and talked until midnight.",
+    "verified": false
+  },
+  {
+    "id": "a1__arrive__v__1",
+    "word": "arrive",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈraɪv/",
+    "arabic": "يصل",
+    "definitionEn": "to reach a place at the end of a journey",
+    "exampleEn": "The bus should arrive at the main station in ten minutes.",
+    "verified": false
+  },
+  {
+    "id": "a1__art__n__1",
+    "word": "art",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ɑːrt/",
+    "arabic": "فن",
+    "definitionEn": "the expression of ideas and feelings through painting, drawing, or music",
+    "exampleEn": "She enjoys visiting small museums to look at modern art.",
+    "verified": false
+  },
+  {
+    "id": "a1__article__n__1",
+    "word": "article",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɑːrtəkəl/",
+    "arabic": "مقالة / مقال",
+    "definitionEn": "a piece of writing on a particular subject in a newspaper or online",
+    "exampleEn": "I read an interesting article about sleep habits this morning.",
+    "verified": false
+  },
+  {
+    "id": "a1__artist__n__1",
+    "word": "artist",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɑːrtəst/",
+    "arabic": "فنان / رسام",
+    "definitionEn": "a person who creates paintings, drawings, or other works of art",
+    "exampleEn": "A local artist painted the bright mural on that wall.",
+    "verified": false
+  },
+  {
+    "id": "a1__as__prep__1",
+    "word": "as",
+    "altSpellings": [],
+    "pos": [
+      "prep"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/æz/",
+    "arabic": "كـ / مثل / كما",
+    "definitionEn": "used to compare things or describe someone's role or job",
+    "exampleEn": "She works as a translator for a small publishing company.",
+    "verified": false
+  },
+  {
+    "id": "a1__ask__v__1",
+    "word": "ask",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/æsk/",
+    "arabic": "يسأل / يطلب",
+    "definitionEn": "to say or write a question, or request something",
+    "exampleEn": "Do not hesitate to ask if you need help with the form.",
+    "verified": false
+  },
+  {
+    "id": "a1__at__prep__1",
+    "word": "at",
+    "altSpellings": [],
+    "pos": [
+      "prep"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/æt/",
+    "arabic": "في / عند",
+    "definitionEn": "used to indicate a specific place, time, or point",
+    "exampleEn": "We agreed to meet at the cafe beside the library.",
+    "verified": false
+  },
+  {
+    "id": "a1__august__n__1",
+    "word": "August",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɔːɡəst/",
+    "arabic": "آب / أغسطس",
+    "definitionEn": "the eighth month of the year",
+    "exampleEn": "Many families travel to the coast during August.",
+    "verified": false
+  },
+  {
+    "id": "a1__aunt__n__1",
+    "word": "aunt",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ænt/",
+    "arabic": "عمة / خالة",
+    "definitionEn": "the sister of your father or mother, or your uncle's wife",
+    "exampleEn": "My aunt taught me how to bake bread when I was young.",
+    "verified": false
+  },
+  {
+    "id": "a1__autumn__n__1",
+    "word": "autumn",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈɔːtəm/",
+    "arabic": "خريف",
+    "definitionEn": "the season between summer and winter when leaves fall from trees",
+    "exampleEn": "The parks look colorful in autumn as the leaves turn yellow.",
+    "verified": false
+  },
+  {
+    "id": "a1__away__adv__1",
+    "word": "away",
+    "altSpellings": [],
+    "pos": [
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/əˈweɪ/",
+    "arabic": "بعيداً",
+    "definitionEn": "to or at a distance from a particular place or person",
+    "exampleEn": "The nearest pharmacy is about ten minutes away on foot.",
+    "verified": false
+  },
+  {
+    "id": "a1__baby__n__1",
+    "word": "baby",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbeɪbi/",
+    "arabic": "رضيع / طفل صغير",
+    "definitionEn": "a very young child who cannot walk or talk yet",
+    "exampleEn": "The baby finally fell asleep after listening to soft music.",
+    "verified": false
+  },
+  {
+    "id": "a1__back__adv-n__1",
+    "word": "back",
+    "altSpellings": [],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bæk/",
+    "arabic": "ظهر / إلى الوراء",
+    "definitionEn": "the rear part of the body; returning to a previous place or state",
+    "exampleEn": "I left my keys at home, so I had to go back.",
+    "verified": false
+  },
+  {
+    "id": "a1__bad__adj__1",
+    "word": "bad",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bæd/",
+    "arabic": "سيئ",
+    "definitionEn": "of poor quality, unpleasant, or not good",
+    "exampleEn": "The road was closed because of the bad weather last night.",
+    "verified": false
+  },
+  {
+    "id": "a1__bag__n__1",
+    "word": "bag",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bæɡ/",
+    "arabic": "حقيبة / كيس",
+    "definitionEn": "a container made of cloth, leather, or plastic used to carry things",
+    "exampleEn": "Remember to put your charger inside your travel bag.",
+    "verified": false
+  },
+  {
+    "id": "a1__ball__n__1",
+    "word": "ball",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɔːl/",
+    "arabic": "كرة",
+    "definitionEn": "a round object used in games and sports",
+    "exampleEn": "The children kicked the ball across the empty field.",
+    "verified": false
+  },
+  {
+    "id": "a1__banana__n__1",
+    "word": "banana",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bəˈnænə/",
+    "arabic": "موزة",
+    "definitionEn": "a long curved fruit with yellow skin and soft sweet flesh",
+    "exampleEn": "I usually eat a banana before going for a morning walk.",
+    "verified": false
+  },
+  {
+    "id": "a1__band__n__1",
+    "word": "band",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bænd/",
+    "arabic": "فرقة موسيقية",
+    "definitionEn": "a small group of musicians who play popular music together",
+    "exampleEn": "A live band played softly in the corner of the restaurant.",
+    "verified": false
+  },
+  {
+    "id": "a1__bank__s_money__n__1",
+    "word": "bank",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bæŋk/",
+    "arabic": "مصرف / بنك",
+    "definitionEn": "a place where people keep, borrow, and exchange money",
+    "exampleEn": "I need to visit the bank before it closes at four.",
+    "verified": false
+  },
+  {
+    "id": "a1__bath__n__1",
+    "word": "bath",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bæθ/",
+    "arabic": "حوض استحمام / استحمام",
+    "definitionEn": "a large container filled with water for washing the whole body; the act of washing your body in one",
+    "exampleEn": "He took a warm bath to relax after a long shift.",
+    "verified": false
+  },
+  {
+    "id": "a1__bathroom__n__1",
+    "word": "bathroom",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbæθˌruːm/",
+    "arabic": "حمام",
+    "definitionEn": "a room containing a bath or shower, a sink, and usually a toilet",
+    "exampleEn": "The bathroom is at the end of the hall on your left.",
+    "verified": false
+  },
+  {
+    "id": "a1__be__auxiliary_v-v__1",
+    "word": "be",
+    "altSpellings": [],
+    "pos": [
+      "v",
+      "auxiliary v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/biː/",
+    "arabic": "يكون",
+    "definitionEn": "to exist, happen, or have a particular state or quality",
+    "exampleEn": "It will be much easier if we organize the list first.",
+    "verified": false
+  },
+  {
+    "id": "a1__beach__n__1",
+    "word": "beach",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/biːtʃ/",
+    "arabic": "شاطئ",
+    "definitionEn": "an area of sand or small stones beside the sea",
+    "exampleEn": "We spent the whole Saturday reading by the beach.",
+    "verified": false
+  },
+  {
+    "id": "a1__beautiful__adj__1",
+    "word": "beautiful",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbjuːtəfəl/",
+    "arabic": "جميل",
+    "definitionEn": "very pleasing to look at, listen to, or experience",
+    "exampleEn": "They stayed in a small hotel overlooking a beautiful lake.",
+    "verified": false
+  },
+  {
+    "id": "a1__because__conj__1",
+    "word": "because",
+    "altSpellings": [],
+    "pos": [
+      "conj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈkɔːz/",
+    "arabic": "لأن",
+    "definitionEn": "for the reason that",
+    "exampleEn": "We canceled the picnic because dark clouds filled the sky.",
+    "verified": false
+  },
+  {
+    "id": "a1__become__v__1",
+    "word": "become",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈkʌm/",
+    "arabic": "يصبح",
+    "definitionEn": "to start to be something or change into a new state",
+    "exampleEn": "Over time, the small town became a busy tourist destination.",
+    "verified": false
+  },
+  {
+    "id": "a1__bed__n__1",
+    "word": "bed",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɛd/",
+    "arabic": "سرير",
+    "definitionEn": "a piece of furniture used for sleeping",
+    "exampleEn": "I was so exhausted that I went straight to bed.",
+    "verified": false
+  },
+  {
+    "id": "a1__bedroom__n__1",
+    "word": "bedroom",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbɛdˌruːm/",
+    "arabic": "غرفة نوم",
+    "definitionEn": "a room used mainly for sleeping",
+    "exampleEn": "The bedroom window faces east and gets morning sunlight.",
+    "verified": false
+  },
+  {
+    "id": "a1__beer__n__1",
+    "word": "beer",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪr/",
+    "arabic": "جعة / بيرة",
+    "definitionEn": "an alcoholic drink made from grain, usually bitter in taste",
+    "exampleEn": "They ordered two cold glasses of beer with their dinner.",
+    "verified": false
+  },
+  {
+    "id": "a1__before__prep__1",
+    "word": "before",
+    "altSpellings": [],
+    "pos": [
+      "prep"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈfɔːr/",
+    "arabic": "قبل",
+    "definitionEn": "earlier than a particular time, event, or action",
+    "exampleEn": "Always lock the back door before going upstairs.",
+    "verified": false
+  },
+  {
+    "id": "a1__begin__v__1",
+    "word": "begin",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈɡɪn/",
+    "arabic": "يبدأ",
+    "definitionEn": "to start doing something or start happening",
+    "exampleEn": "The lecture will begin promptly at ten in the morning.",
+    "verified": false
+  },
+  {
+    "id": "a1__beginning__n__1",
+    "word": "beginning",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈɡɪnɪŋ/",
+    "arabic": "بداية",
+    "definitionEn": "the first part or starting point of something",
+    "exampleEn": "I missed the beginning of the movie because of traffic.",
+    "verified": false
+  },
+  {
+    "id": "a1__behind__adv-prep__1",
+    "word": "behind",
+    "altSpellings": [],
+    "pos": [
+      "prep",
+      "adv"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈhaɪnd/",
+    "arabic": "خلف / وراء",
+    "definitionEn": "at or toward the back of someone or something",
+    "exampleEn": "There is a small garden hidden behind the old building.",
+    "verified": false
+  },
+  {
+    "id": "a1__believe__v__1",
+    "word": "believe",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈliːv/",
+    "arabic": "يصدّق / يؤمن بـ",
+    "definitionEn": "to feel sure that something is true or real",
+    "exampleEn": "Nobody could believe how fast the week had passed.",
+    "verified": false
+  },
+  {
+    "id": "a1__below__adv-prep__1",
+    "word": "below",
+    "altSpellings": [],
+    "pos": [
+      "adv",
+      "prep"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈloʊ/",
+    "arabic": "تحت / أسفل",
+    "definitionEn": "at or to a lower level or position than something else",
+    "exampleEn": "Temperatures often drop below zero during winter nights.",
+    "verified": false
+  },
+  {
+    "id": "a1__best__adj__1",
+    "word": "best",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɛst/",
+    "arabic": "الأفضل",
+    "definitionEn": "of the highest quality; better than all others",
+    "exampleEn": "That was the best meal I have eaten all year.",
+    "verified": false
+  },
+  {
+    "id": "a1__better__adj__1",
+    "word": "better",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbɛtər/",
+    "arabic": "أفضل",
+    "definitionEn": "of higher quality or more suitable than something else",
+    "exampleEn": "Your pronunciation sounds much better than it did last month.",
+    "verified": false
+  },
+  {
+    "id": "a1__between__prep__1",
+    "word": "between",
+    "altSpellings": [],
+    "pos": [
+      "prep"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪˈtwiːn/",
+    "arabic": "بين",
+    "definitionEn": "in the space, time, or amount that separates two things",
+    "exampleEn": "The pharmacy sits between the bakery and the post office.",
+    "verified": false
+  },
+  {
+    "id": "a1__bicycle__n__1",
+    "word": "bicycle",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbaɪsɪkəl/",
+    "arabic": "دراجة هوائية",
+    "definitionEn": "a two-wheeled vehicle that you ride by pushing pedals",
+    "exampleEn": "He rides his bicycle to work whenever the weather is dry.",
+    "verified": false
+  },
+  {
+    "id": "a1__big__adj__1",
+    "word": "big",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪɡ/",
+    "arabic": "كبير",
+    "definitionEn": "large in size, amount, or degree",
+    "exampleEn": "They bought a big dining table for family gatherings.",
+    "verified": false
+  },
+  {
+    "id": "a1__bike__n__1",
+    "word": "bike",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/baɪk/",
+    "arabic": "دراجة",
+    "definitionEn": "a shorter, informal word for a bicycle",
+    "exampleEn": "She parked her bike outside the library entrance.",
+    "verified": false
+  },
+  {
+    "id": "a1__bill__n__1",
+    "word": "bill",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɪl/",
+    "arabic": "فاتورة",
+    "definitionEn": "a written statement showing how much money you owe",
+    "exampleEn": "We asked the waiter for the bill after finishing dessert.",
+    "verified": false
+  },
+  {
+    "id": "a1__bird__n__1",
+    "word": "bird",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɜːrd/",
+    "arabic": "طائر",
+    "definitionEn": "an animal with feathers and wings, most of which can fly",
+    "exampleEn": "A small bird built a nest above our front window.",
+    "verified": false
+  },
+  {
+    "id": "a1__birthday__n__1",
+    "word": "birthday",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbɜːrθˌdeɪ/",
+    "arabic": "عيد ميلاد",
+    "definitionEn": "the date on which a person was born, celebrated each year",
+    "exampleEn": "We organized a surprise dinner for her birthday last Friday.",
+    "verified": false
+  },
+  {
+    "id": "a1__black__adj-n__1",
+    "word": "black",
+    "altSpellings": [],
+    "pos": [
+      "adj",
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/blæk/",
+    "arabic": "أسود",
+    "definitionEn": "the darkest color, like the night sky without light",
+    "exampleEn": "He prefers wearing a simple black jacket in winter.",
+    "verified": false
+  },
+  {
+    "id": "a1__blog__n__1",
+    "word": "blog",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/blɔːɡ/",
+    "arabic": "مدوّنة",
+    "definitionEn": "a website where someone regularly writes articles or personal posts",
+    "exampleEn": "She writes a popular blog about simple home cooking.",
+    "verified": false
+  },
+  {
+    "id": "a1__blonde__adj__1",
+    "word": "blonde",
+    "altSpellings": [
+      "blond"
+    ],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/blɑːnd/",
+    "arabic": "أشقر / شقراء",
+    "definitionEn": "having pale yellow or golden hair",
+    "exampleEn": "The boy with blonde hair sat near the front row.",
+    "verified": false
+  },
+  {
+    "id": "a1__blue__adj-n__1",
+    "word": "blue",
+    "altSpellings": [],
+    "pos": [
+      "adj",
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bluː/",
+    "arabic": "أزرق",
+    "definitionEn": "the color of a clear sky during the daytime",
+    "exampleEn": "There was not a single cloud in the blue sky today.",
+    "verified": false
+  },
+  {
+    "id": "a1__boat__n__1",
+    "word": "boat",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/boʊt/",
+    "arabic": "قارب",
+    "definitionEn": "a small vehicle used for traveling across water",
+    "exampleEn": "We took a small wooden boat across the calm river.",
+    "verified": false
+  },
+  {
+    "id": "a1__body__n__1",
+    "word": "body",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbɑːdi/",
+    "arabic": "جسم / جسد",
+    "definitionEn": "the whole physical structure of a person or animal",
+    "exampleEn": "Regular exercise keeps both the body and mind healthy.",
+    "verified": false
+  },
+  {
+    "id": "a1__book__n__1",
+    "word": "book",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bʊk/",
+    "arabic": "كتاب",
+    "definitionEn": "a written or printed work with pages held together inside a cover",
+    "exampleEn": "I always carry a book to read while waiting for the bus.",
+    "verified": false
+  },
+  {
+    "id": "a1__boot__n__1",
+    "word": "boot",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/buːt/",
+    "arabic": "حذاء طويل الساق / جزمة",
+    "definitionEn": "a strong shoe that covers the foot and ankle, and sometimes the lower leg",
+    "exampleEn": "Wear your waterproof boots because the path is still muddy.",
+    "verified": false
+  },
+  {
+    "id": "a1__bored__adj__1",
+    "word": "bored",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɔːrd/",
+    "arabic": "يشعر بالملل",
+    "definitionEn": "feeling tired and impatient because nothing interests you",
+    "exampleEn": "The children grew bored during the long train ride.",
+    "verified": false
+  },
+  {
+    "id": "a1__boring__adj__1",
+    "word": "boring",
+    "altSpellings": [],
+    "pos": [
+      "adj"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbɔːrɪŋ/",
+    "arabic": "مملّ",
+    "definitionEn": "not interesting or exciting in any way",
+    "exampleEn": "The speech was so boring that several people checked their phones.",
+    "verified": false
+  },
+  {
+    "id": "a1__born__v__1",
+    "word": "born",
+    "altSpellings": [],
+    "pos": [
+      "v"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɔːrn/",
+    "arabic": "وُلِد / مولود",
+    "definitionEn": "brought into the world at the start of life",
+    "exampleEn": "She was born in a small coastal town in the north.",
+    "verified": false
+  },
+  {
+    "id": "a1__both__det-pron__1",
+    "word": "both",
+    "altSpellings": [],
+    "pos": [
+      "det",
+      "pron"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/boʊθ/",
+    "arabic": "كلا / كلتا / كلاهما",
+    "definitionEn": "used to refer to two people or things together",
+    "exampleEn": "Both roads lead directly to the main city square.",
+    "verified": false
+  },
+  {
+    "id": "a1__bottle__n__1",
+    "word": "bottle",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbɑːtəl/",
+    "arabic": "زجاجة / قنينة",
+    "definitionEn": "a glass or plastic container with a narrow neck for holding liquids",
+    "exampleEn": "Do not forget to bring a bottle of water on the hike.",
+    "verified": false
+  },
+  {
+    "id": "a1__box__n__1",
+    "word": "box",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɑːks/",
+    "arabic": "صندوق / علبة",
+    "definitionEn": "a container with flat sides, usually made of cardboard or wood",
+    "exampleEn": "We packed all the old photographs into one large box.",
+    "verified": false
+  },
+  {
+    "id": "a1__boy__n__1",
+    "word": "boy",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/bɔɪ/",
+    "arabic": "ولد / فتى",
+    "definitionEn": "a male child or young teenager",
+    "exampleEn": "The boy smiled proudly when he solved the puzzle alone.",
+    "verified": false
+  },
+  {
+    "id": "a1__boyfriend__n__1",
+    "word": "boyfriend",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/ˈbɔɪˌfrɛnd/",
+    "arabic": "حبيب / صديق (علاقة عاطفية)",
+    "definitionEn": "a man or boy that someone has a romantic relationship with",
+    "exampleEn": "She introduced her boyfriend to her parents during dinner.",
+    "verified": false
+  },
+  {
+    "id": "a1__bread__n__1",
+    "word": "bread",
+    "altSpellings": [],
+    "pos": [
+      "n"
+    ],
+    "level": "A1",
+    "senseOrder": 1,
+    "ipa": "/brɛd/",
+    "arabic": "خبز",
+    "definitionEn": "a basic food made from flour and water mixed and baked",
+    "exampleEn": "The bakery down the street sells fresh warm bread every morning.",
+    "verified": false
+  }
+]

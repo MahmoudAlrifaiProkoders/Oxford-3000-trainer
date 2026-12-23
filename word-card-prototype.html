@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نموذج بطاقة الكلمة</title>
+<meta name="claude:search" content="نموذج تجريبي لبطاقة تعليم كلمات إنجليزية لمتحدثي العربية. تستمع وتلفظ الكلمة، تتذكر معناها بتلميحات متدرجة، ثم تكتبها من السماع. Flashcard spelling prototype.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Literata:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f4;--card:#fbfcfd;--ink:#1c2736;--mute:#647084;--acc:#2f5d8a;--on:#fff;--soft:#dfe7ef;--warn:#9a6200;--bad:#a8362f;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141a23;--card:#1d2531;--ink:#e6ebf2;--mute:#97a3b6;--acc:#8db8e2;--on:#10202f;--soft:#2b3646;--warn:#eab866;--bad:#f09a91;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#141a23;--card:#1d2531;--ink:#e6ebf2;--mute:#97a3b6;--acc:#8db8e2;--on:#10202f;--soft:#2b3646;--warn:#eab866;--bad:#f09a91;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif}
+main{max-width:27rem;height:100%;margin:auto;padding:.8rem;display:flex;flex-direction:column;gap:.6rem;text-align:center}
+.bar{height:6px;background:var(--soft);border-radius:9px}.bar i{display:block;height:100%;background:var(--acc);border-radius:9px;transition:width .4s}
+#top{margin:0;color:var(--mute);font-size:.85rem}
+#c{flex:1;min-height:0;display:flex;flex-direction:column;background:var(--card);border-radius:24px;padding:1rem}
+.body{flex:1;overflow:auto;display:flex;flex-direction:column}.body>*:first-child{margin-top:auto}.body>*:last-child{margin-bottom:auto}
+.word{font:600 3rem/1.3 Literata,Georgia,serif;direction:ltr;margin:0}
+.mute{color:var(--mute)}
+button{font:inherit;border:0;border-radius:14px;padding:.6rem 1.1rem;margin:.25rem;background:var(--soft);color:var(--ink)}
+button.p{background:var(--acc);color:var(--on);font-weight:600;padding:.95rem}
+button:focus-visible,label:focus-within{outline:3px solid var(--acc)}
+.foot{display:flex;gap:.2rem}.foot button{flex:1}
+.hint{background:var(--soft);border-radius:12px;padding:.5rem;margin:.25rem 0}
+label{position:relative;display:block;margin:1rem 0;border-radius:12px}
+input{position:absolute;inset:0;width:100%;opacity:0;font-size:16px}
+.boxes{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;direction:ltr}
+.boxes b{width:2rem;height:2.7rem;line-height:2.5rem;border-bottom:3px solid var(--soft);font:600 1.6rem/2.5rem Literata,Georgia,serif}
+.boxes b.x{color:var(--warn);border-color:var(--warn);background:var(--soft)}.boxes b:empty{border-color:var(--acc)}
+.warn{color:var(--warn)}.bad{color:var(--bad)}
+.ok{animation:ok .6s}@keyframes ok{40%{transform:scale(1.04);box-shadow:0 0 0 5px var(--acc)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main><div class="bar"><i id="pg"></i></div><p id="top"></p><div id="c"></div></main><script>
+const W=`ability|əˈbɪləti|She has the ability to learn fast.|being able to do something|قدرة
+accept|əkˈsept|Please accept my gift.|to say yes to something offered|يقبل
+accident|ˈæksɪdənt|He had a car accident.|something bad that happens by chance|حادث
+achieve|əˈtʃiːv|You can achieve your goals.|to reach a goal by working|يحقق
+advantage|ədˈvæntɪdʒ|Speaking English is an advantage.|something that helps you do better|ميزة
+adventure|ədˈventʃər|Our trip was a real adventure.|an exciting and unusual experience|مغامرة
+affect|əˈfekt|Bad sleep can affect your health.|to cause a change in something|يؤثر على
+allow|əˈlaʊ|My parents allow me to travel.|to let someone do something|يسمح
+almost|ˈɔːlmoʊst|It is almost midnight.|nearly, but not completely|تقريباً
+ancient|ˈeɪnʃənt|We visited an ancient city.|very old, from long ago|قديم (أثري)`.split('\n').map(l=>l.split('|'));
+let i=0,step=0,h=0,typo=false,log=[],used=false;
+const $=id=>document.getElementById(id);
+function say(t,r=.9){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=r;speechSynthesis.speak(u)}catch(e){}}
+function mic(){const R=window.SpeechRecognition||window.webkitSpeechRecognition,m=$('m');
+if(!R){m.textContent='متصفحك لا يدعم التعرّف على الصوت. الفظها بصوتك وتابع.';return}
+const r=new R();r.lang='en-US';r.maxAlternatives=3;m.textContent='عم اسمعك…';
+r.onresult=e=>{const a=[...e.results[0]].map(x=>x.transcript.toLowerCase().trim());m.textContent=a.includes(W[i][0])?'✅ فهمتك':'سمعت: '+a[0]+' — جرّب مرة تانية'};
+r.onerror=()=>m.textContent='المايك غير متاح هون. الفظها بصوتك وتابع.';
+try{r.start()}catch(e){r.onerror()}}
+const listen=`<button onclick="say(W[i][0])">🔊 اسمع</button><button onclick="say(W[i][0],.55)">🐢 ببطء</button>`;
+const wrap=(body,foot)=>`<div class="body">${body}</div><div class="foot">${foot}</div>`;
+function boxes(t,x){return [...t].map((l,n)=>`<b class="${n==x?'x':''}">${l}</b>`).join('')}
+function typed(){$('bx').innerHTML=boxes($('in').value)+'<b></b>'}
+function go(n){step=n;h=0;if(n==1)used=false;if(n==2){typo=false}show();if(n==2){say(W[i][0]);$('in').focus()}}
+function show(){
+$('pg').style.width=(i*3+step)/(W.length*3)*100+'%';
+if(i>=W.length){$('top').textContent='خلصت الجلسة';$('c').innerHTML=wrap(log.map(x=>`<div class="hint"><bdi>${x[0]}</bdi>: ${x[1]}</div>`).join(''),'<button class="p" onclick="i=0;log=[];step=0;show()">ابدأ من جديد</button>');return}
+const [w,p,ex,def,ar]=W[i];
+$('top').textContent=`كلمة ${i+1} من ${W.length}`;
+if(step==0)$('c').innerHTML=wrap(`<div class="word">${w}</div><div class="mute" dir="ltr">/${p}/</div><div>${listen}<button onclick="mic()">🎤 الفظها</button></div><div id="m" class="mute"></div>`,'<button class="p" onclick="go(1)">تذكّر المعنى</button>');
+if(step==1){const H=['🔊 سمعت الكلمة',`<bdi>${ex}</bdi>`,`<bdi>${def}</bdi>`,`<b>${ar}</b>`];
+$('c').innerHTML=wrap(`<div class="word">${w}</div><p class="mute">شو معناها؟</p>${H.slice(0,h).map(x=>`<div class="hint">${x}</div>`).join('')}${h<4?`<div><button onclick="h++;if(h==1)say(W[i][0]);if(h==4)used=true;show()">💡 تلميح ${h+1} من 4</button></div>`:''}`,
+h<4?'<button class="p" onclick="go(2)">تذكّرتها</button><button onclick="used=true;h=4;show()">ما عرفتها</button>':'<button class="p" onclick="go(2)">اكتبها</button>')}
+if(step==2)$('c').innerHTML=wrap(`<p class="mute">اكتب الكلمة اللي بتسمعها</p><div>${listen}</div><label><input id="in" dir="ltr" aria-label="الكلمة" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" oninput="typed()" onkeydown="if(event.key=='Enter')check()"><div class="boxes" id="bx"><b></b></div></label><div id="m"></div>`,'<button class="p" onclick="check()">تحقّق</button><button onclick="used=true;reveal()">فرجيني</button>')}
+function dist(a,b){let d=[...Array(b.length+1).keys()];for(let x=1;x<=a.length;x++){let q=d[0];d[0]=x;for(let y=1;y<=b.length;y++){const t=d[y];d[y]=Math.min(t+1,d[y-1]+1,q+(a[x-1]!=b[y-1]));q=t}}return d[b.length]}
+function reveal(){$('m').innerHTML=`<p class="word">${W[i][0]}</p>اكتبها مرة تانية`;$('in').value='';typed();$('in').focus()}
+let busy=false;
+function check(){const w=W[i][0],v=$('in').value.trim().toLowerCase();if(!v||busy)return;
+if(v==w){busy=true;log.push([w,used?'مراجعة أبكر':typo?'صح مع تنبيه':'صح']);$('c').classList.add('ok');$('m').textContent='✅ صح';setTimeout(()=>{busy=false;$('c').classList.remove('ok');i++;step=0;show()},800);return}
+if(dist(v,w)==1){typo=true;let k=0;while(w[k]==v[k])k++;$('m').innerHTML=`<p class="warn">قريبة كتير! انتبه لهالحرف</p><div class="boxes">${boxes(w,Math.min(k,w.length-1))}</div><p class="mute">اكتبها مرة تانية</p>`}
+else{used=true;$('m').innerHTML='<p class="bad">مو هي. اسمعها وجرّب كمان مرة.</p>'}
+$('in').value='';typed();$('in').focus()}
+show();
+</script></body></html>

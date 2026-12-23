@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Never commit copyrighted PDF or user backup JSON files
+*.pdf
+oxford-3000-backup*.json
+backups/
+
+# Temporary local script caches
+scripts/.cmudict-cache.dict
+scripts/.a1-*.json
+scripts/.a2-*.json
+scripts/.*.json
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
